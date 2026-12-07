@@ -73,5 +73,6 @@ My research interest includes Applied Cryptography, Identity Authentication, AI 
 
 
 # 🥚 Others
+- I welcome research collaborations and academic exchanges. Please feel free to reach out if you are interested in my research.
 - If you have any research collaboration or career opportunities that align with my interests and expertise, please feel free to contact me.
 - Fighting
