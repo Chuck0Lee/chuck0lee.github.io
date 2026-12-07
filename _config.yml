@@ -6,7 +6,7 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Qichang Li"
+title                    : "Qichang Li (李其昌)"
 description              : "A Ph.D candidate at Hangzhou Dianzi University"
 repository               : "Chuck0lee/chuck0lee.github.io"
 google_scholar_stats_use_cdn : true
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Qichang Li"
   avatar           : "images/title.jpeg"
-  bio              : "hihihi"
+  bio              : "hhh"
   location         : "HangZhou, China"
   employer         :
   pubmed           : 
