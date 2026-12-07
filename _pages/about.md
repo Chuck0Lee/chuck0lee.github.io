@@ -64,6 +64,8 @@ My research interest includes Applied Cryptography, Identity Authentication, AI 
 
 # 😄 Academic Activities
 - 2021.10 "Smart Space Network and Information Security" advanced training program
+- 2026.11 "The CCF Clear Water Bay Forum on Cybersecurity and Intelligent Security at HKUST"
+- 2026.12 "The IEEE Pacific Rim International Symposium on Dependable Computing (PRDC) 2026 Doctoral Symposium"
 
 
 # 📖 Reviewer 
@@ -71,4 +73,5 @@ My research interest includes Applied Cryptography, Identity Authentication, AI 
 
 
 # 🥚 Others
+- If you have any research collaboration or career opportunities that align with my interests and expertise, please feel free to contact me.
 - Fighting
