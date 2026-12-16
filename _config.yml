@@ -23,17 +23,16 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Qichang Li (李其昌)"
   avatar           : "images/title.jpeg"
-  bio              : "Ph.D. Candidate at HDU | Visiting Scholar at HKUST"
-  location         : "HangZhou, China"
-  employer         :
-  pubmed           : 
+  bio              : "Ph.D. Candidate at HDU | Visiting Intern at HKUST"
+  location         : "Hangzhou / Hong Kong"
+  employer         : "HDU & HKUST"
   googlescholar    : "https://scholar.google.com/citations?user=773qfVwAAAAJ"
   email            : "Leeqc0604@163.com"
-  researchgate     :  "https://www.researchgate.net/profile/Qichang-Li-7" # e.g., "https://www.researchgate.net/profile/yourprofile"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
+  researchgate     : "https://www.researchgate.net/profile/Qichang-Li-7"
+  github           : "Chuck0lee"
+  orcid            : "https://orcid.org/0000-0002-7753-7952"
+  steam            : 
+  youtube          :
   flickr           :
   facebook         :
   foursquare       :
