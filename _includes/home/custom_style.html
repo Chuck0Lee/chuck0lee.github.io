@@ -463,6 +463,13 @@
   }
 
 
+  /* ================= 全页平滑滚动与顶部防遮挡 ================= */
+  html {
+    scroll-behavior: smooth !important;
+  }
+  .section-header {
+    scroll-margin-top: 85px !important; /* 自动预留顶部导航栏高度，滚动后标题完美露在正下方 */
+  }
 
   /* ================= 全局中英文无损显隐规则 ================= */
   html[data-lang="zh"] .lang-en {
