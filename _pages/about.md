@@ -28,4 +28,6 @@ redirect_from:
 
 {% include home/collab.html %}
 
+{% include home/footer.html %}
+
 {% include home/custom_script.html %}
