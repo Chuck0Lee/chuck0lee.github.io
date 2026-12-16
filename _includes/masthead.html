@@ -5,16 +5,26 @@
         <button><div class="navicon"></div></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item">
-            <a href="{{ '/' | relative_url }}">
+            <a href="#top" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">
               <span class="lang-en">Qichang Li</span>
-              <span class="lang-zh" style="display:none;">李其昌</span>
+              <span class="lang-zh">李其昌</span>
             </a>
           </li>
-          {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item">
-              <a href="{{ link.url | relative_url }}">{{ link.title }}</a>
-            </li>
-          {% endfor %}
+          <li class="masthead__menu-item">
+            <a href="#news"><span class="lang-en">News</span><span class="lang-zh">最新动态</span></a>
+          </li>
+          <li class="masthead__menu-item">
+            <a href="#educations"><span class="lang-en">Educations</span><span class="lang-zh">教育背景</span></a>
+          </li>
+          <li class="masthead__menu-item">
+            <a href="#publications"><span class="lang-en">Publications</span><span class="lang-zh">学术论文</span></a>
+          </li>
+          <li class="masthead__menu-item">
+            <a href="#projects"><span class="lang-en">Projects</span><span class="lang-zh">科研项目</span></a>
+          </li>
+          <li class="masthead__menu-item">
+            <a href="#honors"><span class="lang-en">Honors</span><span class="lang-zh">荣誉奖项</span></a>
+          </li>
         </ul>
         <ul class="hidden-links hidden"></ul>
         <div class="nav-lang-wrap">
