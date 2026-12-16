@@ -1,0 +1,8 @@
+<div class="section-header">🔥 <span class="lang-en">News</span><span class="lang-zh" style="display:none;">最新动态</span></div>
+{% for item in site.data.home.news %}
+<div class="interactive-item">
+  <span class="date-tag">{{ item.date }}</span>
+  <span class="lang-en">{{ item.en }}</span>
+  <span class="lang-zh" style="display:none;">{{ item.zh }}</span>
+</div>
+{% endfor %}
