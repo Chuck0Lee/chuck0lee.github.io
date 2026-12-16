@@ -1,0 +1,28 @@
+<script>
+  function applyLanguage(lang) {
+    const enEls = document.querySelectorAll('.lang-en');
+    const zhEls = document.querySelectorAll('.lang-zh');
+    const btn = document.getElementById('lang-toggle');
+
+    if (lang === 'zh') {
+      enEls.forEach(el => el.style.display = 'none');
+      zhEls.forEach(el => el.style.display = '');
+      if (btn) btn.textContent = '🌐 Switch to English';
+    } else {
+      zhEls.forEach(el => el.style.display = 'none');
+      enEls.forEach(el => el.style.display = '');
+      if (btn) btn.textContent = '🌐 切换为中文';
+    }
+    localStorage.setItem('academic_site_lang', lang);
+  }
+
+  function toggleLanguage() {
+    const current = localStorage.getItem('academic_site_lang') || 'en';
+    applyLanguage(current === 'en' ? 'zh' : 'en');
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const saved = localStorage.getItem('academic_site_lang') || 'en';
+    applyLanguage(saved);
+  });
+</script>
