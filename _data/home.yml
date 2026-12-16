@@ -1,0 +1,158 @@
+# ================= 1. 个人简介 =================
+bio:
+  status_en: "Open to Research Collaboration"
+  status_zh: "欢迎科研合作与学术交流"
+  intro_en: "I am currently a <strong>PG Visiting Intern</strong> at <strong>The Hong Kong University of Science and Technology (HKUST)</strong> and a <strong>Ph.D. candidate</strong> in Cyberspace Security at the School of Cyberspace Security, <strong>Hangzhou Dianzi University</strong>."
+  intro_zh: "我目前是<strong>香港科技大学（HKUST）</strong>研究生访问实习生（PG Visiting Intern），同时也是<strong>杭州电子科技大学</strong>网络空间安全学院在读博士生。"
+  interests:
+    - icon: "🔐"
+      en: "Applied Cryptography"
+      zh: "应用密码学 (Applied Cryptography)"
+    - icon: "🪪"
+      en: "Identity Authentication"
+      zh: "身份认证 (Identity Authentication)"
+    - icon: "🤖"
+      en: "AI Agent Security"
+      zh: "AI 智能体安全 (AI Agent Security)"
+
+# ================= 2. 最新动态 (News) =================
+news:
+  - date: "2026.11"
+    en: "🎉🎉 Awarded funding from the <strong>Zhejiang Provincial Natural Science Foundation of China</strong>."
+    zh: "🎉🎉 获批<strong>浙江省自然科学基金</strong>项目资助。"
+  - date: "2026.10"
+    en: '🎉🎉 Our paper "<a href="https://ieeexplore.ieee.org/document/11703418">DPGA: Decentralized and Privacy-Preserving Group Authentication for Data Interactions in Dynamic Vehicular Platoons</a>" was accepted by <strong>IEEE Transactions on Dependable and Secure Computing (TDSC)</strong>!'
+    zh: '🎉🎉 论文 "<a href="https://ieeexplore.ieee.org/document/11703418">DPGA: Decentralized and Privacy-Preserving Group Authentication for Data Interactions in Dynamic Vehicular Platoons</a>" 被信息安全顶刊 <strong>IEEE TDSC</strong> 录用！'
+  - date: "2026.08"
+    en: '🎉🎉 Our paper "<a href="https://ieeexplore.ieee.org/document/11583696">PAPS: A Power-Aware and Physically-Secure Cross-Domain Authentication Scheme for UAV-Assisted VANETs</a>" was accepted by <strong>IEEE Transactions on Dependable and Secure Computing (TDSC)</strong>!'
+    zh: '🎉🎉 论文 "<a href="https://ieeexplore.ieee.org/document/11583696">PAPS: A Power-Aware and Physically-Secure Cross-Domain Authentication Scheme for UAV-Assisted VANETs</a>" 被信息安全顶刊 <strong>IEEE TDSC</strong> 录用！'
+
+# ================= 3. 教育背景 (Educations) =================
+educations:
+  - period_en: "2026.09 - Present"
+    period_zh: "2026.09 - 至今"
+    en: "<strong>PG Visiting Intern</strong>, The Hong Kong University of Science and Technology (HKUST), Hong Kong."
+    zh: "<strong>研究生访问实习生 (PG Visiting Intern)</strong>，香港科技大学 (HKUST)，香港。"
+  - period_en: "2024.09 - Present"
+    period_zh: "2024.09 - 至今"
+    en: '<strong>Ph.D. Candidate</strong> in School of Cyberspace Security, Hangzhou Dianzi University, Zhejiang. Advisor: Prof. <a href="https://faculty.hdu.edu.cn/wlkaqy/xyj/main.htm">Yingjie Xia</a>.'
+    zh: '<strong>博士研究生</strong>，网络空间安全学院，杭州电子科技大学，浙江。导师：<a href="https://faculty.hdu.edu.cn/wlkaqy/xyj/main.htm">夏莹杰</a> 教授。'
+  - period_en: "2021.09 - 2024.06"
+    period_zh: "2021.09 - 2024.06"
+    en: "<strong>M.E.</strong> in Electrical and Electronic Information, Jilin University of Chemical Technology, Jilin."
+    zh: "<strong>工学硕士</strong>，电子信息专业，吉林化工学院，吉林。"
+  - period_en: "2017.09 - 2021.06"
+    period_zh: "2017.09 - 2021.06"
+    en: "<strong>B.E.</strong> in School of Computer Science and Technology, Hebei Finance University, Hebei."
+    zh: "<strong>工学学士</strong>，计算机科学与技术学院，河北金融学院，河北。"
+
+# ================= 4. 学术论文 (Publications) =================
+publications:
+  - title: "LETA: A Lattice-based Efficient and Traceable Privacy-Preserving Batch Authentication Scheme for Vehicle Platoon in VANETs"
+    url: "https://ieeexplore.ieee.org/document/11006564"
+    authors: "<strong>Q. Li</strong>, Y. Xia, et al."
+    ccf: "CCF-A"
+    venue: "IEEE JSAC (IF: 17.2)"
+    year: "2025"
+
+  - title: "DPGA: Decentralized and Privacy-Preserving Group Authentication for Data Interactions in Dynamic Vehicular Platoons"
+    url: "https://ieeexplore.ieee.org/document/11703418"
+    authors: "Y. Xia, <strong>Q. Li</strong>, et al."
+    ccf: "CCF-A"
+    venue: "IEEE TDSC (IF: 6.8)"
+    year: "2026"
+
+  - title: "PAPS: A Power-Aware and Physically-Secure Cross-Domain Authentication Scheme for UAV-Assisted VANETs"
+    url: "https://ieeexplore.ieee.org/document/11583696"
+    authors: "X. Liu, X. Zhao, Y. Xia, Y. Li, Y. Zhang, <strong>Q. Li</strong>, X. Liu"
+    ccf: "CCF-A"
+    venue: "IEEE TDSC (IF: 6.8)"
+    year: "2026"
+
+  - title: "Secure Data Sensing, Computing, and Dissemination in Vehicular Ad Hoc Networks [Monograph]"
+    url: "https://link.springer.com/book/10.1007/978-981-96-3121-6"
+    authors: "Y. Xia, X. Liu, H. Wu, <strong>Q. Li</strong>"
+    ccf: ""
+    venue: "Springer"
+    year: "2025"
+
+  - title: "A method for network intrusion detection based on GAN-CNN-BiLSTM"
+    url: "https://thesai.org/Publications/ViewPaper?Volume=14&Issue=5&Code=IJACSA&SerialNo=44"
+    authors: "S. Li, <strong>Q. Li</strong>, M. Li"
+    ccf: ""
+    venue: "IJACSA, 14(5)"
+    year: "2023"
+
+  - title: "Improved deep learning intrusion detection model based on GAN data enhancement"
+    url: "https://journals.sagepub.com/doi/10.1177/18758967241305471"
+    authors: "S. Li, <strong>Q. Li</strong>, M. Li, et al."
+    ccf: ""
+    venue: "Journal of Intelligent & Fuzzy Systems, 49(1): 125-139"
+    year: "2025"
+
+  - title: "Hyperchaotic Image Encryption System Based on Deep Learning LSTM"
+    url: "https://thesai.org/Publications/ViewPaper?Volume=14&Issue=11&Code=IJACSA&SerialNo=79"
+    authors: "S. Li, M. Li, <strong>Q. Li</strong>, et al."
+    ccf: ""
+    venue: "IJACSA, 14(11)"
+    year: "2023"
+
+# ================= 5. 科研项目 (Projects) =================
+projects:
+  - date: "2027"
+    en: '<strong>Zhejiang Provincial Natural Science Foundation of China</strong>, <em>"Research on Continuous Trusted Interaction Mechanism for Embodied Intelligence"</em> — <strong>Project Leader</strong>'
+    zh: '<strong>浙江省自然科学基金项目</strong>，《具身智能持续可信交互机制研究》 — <strong>项目负责人</strong>'
+  - date: "2024 - Present"
+    en: "<strong>National Natural Science Foundation of China (NSFC)</strong> — Participant"
+    zh: "<strong>国家自然科学基金项目</strong> — 参与"
+  - date: "2021 - 2023"
+    en: "<strong>Scientific Research Project of Jilin Provincial Education Department</strong> — Participant"
+    zh: "<strong>吉林省教育厅科学研究项目</strong> — 参与"
+
+# ================= 6. 荣誉与奖项 (Honors) =================
+honors:
+  - icon: "🏆"
+    en: "<strong>2026-2027</strong> School Scholarship First Class"
+    zh: "<strong>2026-2027</strong> 学年校一等奖学金"
+  - icon: "🏆"
+    en: "<strong>2023-2024</strong> School Scholarship First Class (top 2%)"
+    zh: "<strong>2023-2024</strong> 学年校一等奖学金（前 2%）"
+  - icon: "🏆"
+    en: "<strong>2022-2023</strong> School Scholarship First Class (top 10%)"
+    zh: "<strong>2022-2023</strong> 学年校一等奖学金（前 10%）"
+  - icon: "🥇"
+    en: "<strong>2022-2023 & 2023-2024</strong> Excellent Graduate Student"
+    zh: "<strong>2022-2023 & 2023-2024</strong> 学年优秀研究生"
+  - icon: "🥇"
+    en: 'Gold Award of the 14th "Challenge Cup" QinChuangYuan Platform National College Students\' Entrepreneurship Competition (2nd)'
+    zh: '第十四届“挑战杯”秦创原中国大学生创业计划竞赛全国金奖（第 2 完成人）'
+  - icon: "🥉"
+    en: 'Third Prize in the 11th "Certification Cup" Mathematical China Online Modeling Challenge in 2018'
+    zh: '2018 年第十一届“认证杯”数学中国数学建模网络挑战赛三等奖'
+  - icon: "📜"
+    en: "3 items of Software Copyright"
+    zh: "授权软件著作权 3 项"
+
+# ================= 7. 学术活动 (Activities) =================
+activities:
+  - date: "2026.12"
+    en: '"The IEEE Pacific Rim International Symposium on Dependable Computing (PRDC) 2026 Doctoral Symposium"'
+    zh: "IEEE 环太平洋可信计算国际会议（PRDC 2026）博士生论坛"
+  - date: "2026.11"
+    en: '"The CCF Clear Water Bay Forum on Cybersecurity and Intelligent Security at HKUST"'
+    zh: "CCF 清水湾网络与智能安全论坛（香港科技大学）"
+  - date: "2021.10"
+    en: '"Smart Space Network and Information Security" Advanced Training Program'
+    zh: "“智能空间网络与信息安全”高级研修班"
+
+# ================= 8. 期刊审稿 (Reviewer) =================
+reviewers:
+  - "IEEE TIFS"
+  - "IEEE TDSC"
+  - "IEEE TMC"
+  - "IEEE Access"
+
+# ================= 9. 合作与联系 (Collaboration) =================
+collab:
+  en: "I welcome research collaborations and academic exchanges. Please feel free to reach out if you are interested in my research.<br>If you have any research collaboration or career opportunities that align with my interests and expertise, please feel free to contact me. Fighting!"
+  zh: "欢迎任何形式的科研合作与学术交流！如果您对我的研究方向感兴趣，请随时与我联系。<br>若有与我研究兴趣相契合的科研合作或职业发展机会，也欢迎随时沟通交流。Fighting!"
