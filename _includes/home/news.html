@@ -1,20 +1,29 @@
 <div class="section-header">
   🔥 <span class="lang-en">News</span><span class="lang-zh">最新动态</span>
-  <div class="news-controls">
-    <span id="news-counter" class="news-counter">1 / {{ site.data.home.news.size }}</span>
-    <button class="news-nav-btn" onclick="stepNews(-1)" title="Previous">‹</button>
-    <button class="news-nav-btn" onclick="stepNews(1)" title="Next">›</button>
-  </div>
 </div>
 
-<div class="news-ticker-box" id="news-ticker" onmouseenter="pauseNews()" onmouseleave="resumeNews()">
-  {% for item in site.data.home.news %}
-  <div class="news-slide {% if forloop.first %}active{% endif %}">
-    <span class="date-tag">{{ item.date }}</span>
-    <span class="news-text">
-      <span class="lang-en">{{ item.en }}</span>
-      <span class="lang-zh">{{ item.zh }}</span>
-    </span>
+<div class="news-marquee-window">
+  <div class="news-marquee-track">
+    <!-- 第一组列表 -->
+    {% for item in site.data.home.news %}
+    <div class="news-marquee-item">
+      <span class="date-tag">{{ item.date }}</span>
+      <span class="news-text">
+        <span class="lang-en">{{ item.en }}</span>
+        <span class="lang-zh">{{ item.zh }}</span>
+      </span>
+    </div>
+    {% endfor %}
+
+    <!-- 第二组克隆列表（用于首尾无缝衔接） -->
+    {% for item in site.data.home.news %}
+    <div class="news-marquee-item" aria-hidden="true">
+      <span class="date-tag">{{ item.date }}</span>
+      <span class="news-text">
+        <span class="lang-en">{{ item.en }}</span>
+        <span class="lang-zh">{{ item.zh }}</span>
+      </span>
+    </div>
+    {% endfor %}
   </div>
-  {% endfor %}
 </div>
