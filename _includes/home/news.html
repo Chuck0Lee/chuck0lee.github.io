@@ -1,8 +1,20 @@
-<div class="section-header">🔥 <span class="lang-en">News</span><span class="lang-zh" style="display:none;">最新动态</span></div>
-{% for item in site.data.home.news %}
-<div class="interactive-item">
-  <span class="date-tag">{{ item.date }}</span>
-  <span class="lang-en">{{ item.en }}</span>
-  <span class="lang-zh" style="display:none;">{{ item.zh }}</span>
+<div class="section-header">
+  🔥 <span class="lang-en">News</span><span class="lang-zh">最新动态</span>
+  <div class="news-controls">
+    <span id="news-counter" class="news-counter">1 / {{ site.data.home.news.size }}</span>
+    <button class="news-nav-btn" onclick="stepNews(-1)" title="Previous">‹</button>
+    <button class="news-nav-btn" onclick="stepNews(1)" title="Next">›</button>
+  </div>
 </div>
-{% endfor %}
+
+<div class="news-ticker-box" id="news-ticker" onmouseenter="pauseNews()" onmouseleave="resumeNews()">
+  {% for item in site.data.home.news %}
+  <div class="news-slide {% if forloop.first %}active{% endif %}">
+    <span class="date-tag">{{ item.date }}</span>
+    <span class="news-text">
+      <span class="lang-en">{{ item.en }}</span>
+      <span class="lang-zh">{{ item.zh }}</span>
+    </span>
+  </div>
+  {% endfor %}
+</div>
