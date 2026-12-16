@@ -471,9 +471,15 @@
     scroll-margin-top: 85px !important; /* 自动预留顶部导航栏高度，滚动后标题完美露在正下方 */
   }
 
-  /* ================= 全局中英文无损显隐规则 ================= */
+  /* ================= 全局中英文无损显隐规则（强制覆盖行内 display:none） ================= */
   html[data-lang="zh"] .lang-en {
     display: none !important;
+  }
+  html[data-lang="zh"] span.lang-zh {
+    display: inline !important;
+  }
+  html[data-lang="zh"] div.lang-zh {
+    display: block !important;
   }
   html:not([data-lang="zh"]) .lang-zh {
     display: none !important;
