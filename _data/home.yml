@@ -1,5 +1,6 @@
 # ================= 1. 个人简介 =================
 bio:
+  citations: "51"
   status_en: "Open to Research Collaboration"
   status_zh: "欢迎科研合作与学术交流"
   intro_en: >-
@@ -26,14 +27,14 @@ news:
       🎉🎉 获批<strong>浙江省自然科学基金</strong>项目资助。
   - date: "2026.10"
     en: >-
-      🎉🎉 Our paper "<a href="https://ieeexplore.ieee.org/document/11703418">DPGA: Decentralized and Privacy-Preserving Group Authentication for Data Interactions in Dynamic Vehicular Platoons</a>" was accepted by <strong>IEEE Transactions on Dependable and Secure Computing (TDSC)</strong>!
+      🎉🎉 Our paper "<a href="https://ieeexplore.ieee.org/document/11703418" target="_blank">DPGA: Decentralized and Privacy-Preserving Group Authentication for Data Interactions in Dynamic Vehicular Platoons</a>" was accepted by <strong>IEEE Transactions on Dependable and Secure Computing (TDSC)</strong>!
     zh: >-
-      🎉🎉 论文 "<a href="https://ieeexplore.ieee.org/document/11703418">DPGA: Decentralized and Privacy-Preserving Group Authentication for Data Interactions in Dynamic Vehicular Platoons</a>" 被信息安全顶刊 <strong>IEEE TDSC</strong> 录用！
+      🎉🎉 论文 "<a href="https://ieeexplore.ieee.org/document/11703418" target="_blank">DPGA: Decentralized and Privacy-Preserving Group Authentication for Data Interactions in Dynamic Vehicular Platoons</a>" 被信息安全顶刊 <strong>IEEE TDSC</strong> 录用！
   - date: "2026.08"
     en: >-
-      🎉🎉 Our paper "<a href="https://ieeexplore.ieee.org/document/11583696">PAPS: A Power-Aware and Physically-Secure Cross-Domain Authentication Scheme for UAV-Assisted VANETs</a>" was accepted by <strong>IEEE Transactions on Dependable and Secure Computing (TDSC)</strong>!
+      🎉🎉 Our paper "<a href="https://ieeexplore.ieee.org/document/11583696" target="_blank">PAPS: A Power-Aware and Physically-Secure Cross-Domain Authentication Scheme for UAV-Assisted VANETs</a>" was accepted by <strong>IEEE Transactions on Dependable and Secure Computing (TDSC)</strong>!
     zh: >-
-      🎉🎉 论文 "<a href="https://ieeexplore.ieee.org/document/11583696">PAPS: A Power-Aware and Physically-Secure Cross-Domain Authentication Scheme for UAV-Assisted VANETs</a>" 被信息安全顶刊 <strong>IEEE TDSC</strong> 录用！
+      🎉🎉 论文 "<a href="https://ieeexplore.ieee.org/document/11583696" target="_blank">PAPS: A Power-Aware and Physically-Secure Cross-Domain Authentication Scheme for UAV-Assisted VANETs</a>" 被信息安全顶刊 <strong>IEEE TDSC</strong> 录用！
 
 # ================= 3. 教育背景 (Educations) =================
 educations:
@@ -46,9 +47,9 @@ educations:
   - period_en: "2024.09 - Present"
     period_zh: "2024.09 - 至今"
     en: >-
-      <strong>Ph.D. Candidate</strong> in School of Cyberspace Security, Hangzhou Dianzi University, Zhejiang. Advisor: Prof. <a href="https://faculty.hdu.edu.cn/wlkaqy/xyj/main.htm">Yingjie Xia</a>.
+      <strong>Ph.D. Candidate</strong> in School of Cyberspace Security, Hangzhou Dianzi University, Zhejiang. Advisor: Prof. <a href="https://faculty.hdu.edu.cn/wlkaqy/xyj/main.htm" target="_blank">Yingjie Xia</a>.
     zh: >-
-      <strong>博士研究生</strong>，网络空间安全学院，杭州电子科技大学，浙江。导师：<a href="https://faculty.hdu.edu.cn/wlkaqy/xyj/main.htm">夏莹杰</a> 教授。
+      <strong>博士研究生</strong>，网络空间安全学院，杭州电子科技大学，浙江。导师：<a href="https://faculty.hdu.edu.cn/wlkaqy/xyj/main.htm" target="_blank">夏莹杰</a> 教授。
   - period_en: "2021.09 - 2024.06"
     period_zh: "2021.09 - 2024.06"
     en: >-
