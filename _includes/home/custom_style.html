@@ -539,7 +539,39 @@
     }
   }
 
+/* ================= 导航栏切换按钮强制显示与邮箱样式 ================= */
+  .greedy-nav .nav-lang-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+    flex-shrink: 0 !important;
+    margin-left: auto !important;
+    position: relative !important;
+    z-index: 20 !important;
+    cursor: pointer !important;
+    padding: 5px 15px !important;
+    border-radius: 999px !important;
+    border: 1.5px solid #2563eb !important;
+    background: #eff6ff !important;
+    color: #1d4ed8 !important;
+    font-size: 0.85em !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+    transition: all 0.22s ease !important;
+  }
+  .greedy-nav .nav-lang-btn:hover {
+    background: #2563eb !important;
+    color: #ffffff !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25) !important;
+  }
 
+  .mp-email-link {
+    text-decoration: none !important;
+    word-break: break-all;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.8em !important;
+  }
 
   /* ================= 简介顶部状态与 Google Scholar 定制胶囊 ================= */
   .hero-status-row {
