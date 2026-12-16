@@ -1,28 +1,52 @@
 <script>
+  /* ================= 1. 零错乱全局中英文切换 ================= */
   function applyLanguage(lang) {
-    const enEls = document.querySelectorAll('.lang-en');
-    const zhEls = document.querySelectorAll('.lang-zh');
-    const btn = document.getElementById('lang-toggle');
-
-    if (lang === 'zh') {
-      enEls.forEach(el => el.style.display = 'none');
-      zhEls.forEach(el => el.style.display = '');
-      if (btn) btn.textContent = '🌐 Switch to English';
-    } else {
-      zhEls.forEach(el => el.style.display = 'none');
-      enEls.forEach(el => el.style.display = '');
-      if (btn) btn.textContent = '🌐 切换为中文';
-    }
+    document.documentElement.setAttribute('data-lang', lang);
+    document.querySelectorAll('#lang-toggle, .nav-lang-btn').forEach(btn => {
+      btn.textContent = (lang === 'zh') ? '🌐 English' : '🌐 中文';
+    });
     localStorage.setItem('academic_site_lang', lang);
   }
 
   function toggleLanguage() {
-    const current = localStorage.getItem('academic_site_lang') || 'en';
+    const current = document.documentElement.getAttribute('data-lang') || 'en';
     applyLanguage(current === 'en' ? 'zh' : 'en');
+  }
+
+  /* ================= 2. News 单条滚动播放控制器 ================= */
+  let currentNewsIdx = 0;
+  let newsTimer = null;
+
+  function showNewsSlide(index) {
+    const slides = document.querySelectorAll('#news-ticker .news-slide');
+    const counter = document.getElementById('news-counter');
+    if (!slides.length) return;
+
+    currentNewsIdx = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => {
+      slide.classList.toggle('active', i === currentNewsIdx);
+    });
+    if (counter) {
+      counter.textContent = `${currentNewsIdx + 1} / ${slides.length}`;
+    }
+  }
+
+  function stepNews(delta) {
+    showNewsSlide(currentNewsIdx + delta);
+  }
+
+  function pauseNews() {
+    if (newsTimer) clearInterval(newsTimer);
+  }
+
+  function resumeNews() {
+    pauseNews();
+    newsTimer = setInterval(() => stepNews(1), 4000);
   }
 
   document.addEventListener('DOMContentLoaded', () => {
     const saved = localStorage.getItem('academic_site_lang') || 'en';
     applyLanguage(saved);
+    resumeNews();
   });
 </script>
