@@ -6,32 +6,39 @@
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 {% assign bio = site.data.home.bio %}
 
-<div class="lang-toolbar">
-  <span class="status-pill">
-    <span class="status-dot"></span>
-    <span class="lang-en">{{ bio.status_en }}</span>
-    <span class="lang-zh" style="display:none;">{{ bio.status_zh }}</span>
-  </span>
-  <button id="lang-toggle" class="lang-switch-btn" onclick="toggleLanguage()">🌐 切换为中文</button>
-</div>
-
 <div class="hero-bio-card">
-  <div class="lang-en">
+  <!-- 顶部状态徽章 -->
+  <div class="hero-status-row">
+    <span class="status-pill">
+      <span class="status-dot"></span>
+      <span class="lang-en">{{ bio.status_en }}</span>
+      <span class="lang-zh">{{ bio.status_zh }}</span>
+    </span>
+
+    <!-- 美化版 Google Scholar 引用胶囊 -->
+    <a class="scholar-pill" href="https://scholar.google.com/citations?user=773qfVwAAAAJ" target="_blank" title="View Google Scholar Profile">
+      <i class="fas fa-graduation-cap"></i>
+      <span class="scholar-label">Google Scholar</span>
+      <img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&label=Citations&labelColor=eff6ff&color=2563eb&style=flat-square" alt="Citations">
+    </a>
+  </div>
+
+  <!-- 个人简介正文 -->
+  <div class="lang-en hero-intro-text">
     {{ bio.intro_en }}
     <div class="interest-tags">
       {% for item in bio.interests %}
       <span class="interest-tag">{{ item.icon }} {{ item.en }}</span>
       {% endfor %}
     </div>
-    <a href='https://scholar.google.com'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
   </div>
-  <div class="lang-zh" style="display:none;">
+
+  <div class="lang-zh hero-intro-text">
     {{ bio.intro_zh }}
     <div class="interest-tags">
       {% for item in bio.interests %}
       <span class="interest-tag">{{ item.icon }} {{ item.zh }}</span>
       {% endfor %}
     </div>
-    <a href='https://scholar.google.com'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
   </div>
 </div>
