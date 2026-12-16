@@ -1,0 +1,12 @@
+<div class="section-header">📝 <span class="lang-en">Publications</span><span class="lang-zh" style="display:none;">学术论文</span></div>
+{% for pub in site.data.home.publications %}
+<div class="pub-card">
+  <a class="pub-title" href="{{ pub.url }}">{{ pub.title }}</a>
+  <div class="pub-authors">{{ pub.authors }}</div>
+  {% if pub.ccf and pub.ccf != "" %}
+  <span class="badge-ccf">{{ pub.ccf }}</span>
+  {% endif %}
+  <span class="badge-venue">{{ pub.venue }}</span>
+  <span class="badge-year">{{ pub.year }}</span>
+</div>
+{% endfor %}
