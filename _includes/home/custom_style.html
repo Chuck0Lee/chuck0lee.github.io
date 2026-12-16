@@ -10,250 +10,222 @@
     --border-subtle: #e2e8f0;
   }
 
+  body {
+    background-color: #f8fafc !important;
+  }
+
   .page__content {
     color: var(--text-main);
     font-size: 0.98rem;
   }
 
-  /* ================= 1. 顶部导航栏（Masthead）毛玻璃高级美化 ================= */
+  /* ================= 1. 顶部导航栏（Masthead）高级重塑 ================= */
   .masthead {
-    background: rgba(255, 255, 255, 0.88) !important;
-    backdrop-filter: blur(12px) !important;
-    -webkit-backdrop-filter: blur(12px) !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1000 !important;
+    background: rgba(255, 255, 255, 0.9) !important;
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
     border-bottom: 1px solid #e2e8f0 !important;
-    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.03) !important;
-    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04) !important;
   }
   .masthead__inner-wrap {
-    padding: 0.65em 1em !important;
+    max-width: 1280px !important;
+    padding: 0.6em 1.5em !important;
   }
   .greedy-nav {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
     background: transparent !important;
   }
-  .greedy-nav a {
-    color: #334155 !important;
+  .greedy-nav .visible-links {
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+  }
+  .greedy-nav .visible-links a {
+    color: #475569 !important;
     font-weight: 600 !important;
-    padding: 6px 12px !important;
+    font-size: 0.92em !important;
+    padding: 6px 14px !important;
+    margin: 0 !important;
     border-radius: 8px !important;
     transition: all 0.2s ease !important;
   }
-  .greedy-nav a:hover {
-    color: #2563eb !important;
-    background: #eff6ff !important;
-  }
-  /* 导航栏下划线动画替换为胶囊高亮 */
   .greedy-nav .visible-links a:before {
     display: none !important;
   }
-  .masthead__menu-item--lg a {
-    font-size: 1.12em !important;
-    font-weight: 750 !important;
-    color: #0f172a !important;
-  }
-  .masthead__menu-item--lg a:hover {
+  .greedy-nav .visible-links a:hover {
     color: #2563eb !important;
+    background: #eff6ff !important;
+  }
+  .masthead__menu-home-item a {
+    font-size: 1.15em !important;
+    font-weight: 800 !important;
+    color: #0f172a !important;
+    letter-spacing: -0.02em !important;
+    padding-left: 0 !important;
+  }
+  .masthead__menu-home-item a:hover {
     background: transparent !important;
+    color: #2563eb !important;
+  }
+  .nav-lang-wrap {
+    margin-left: auto !important;
+    padding-left: 12px !important;
+  }
+  .nav-lang-btn {
+    cursor: pointer;
+    padding: 5px 15px;
+    border-radius: 999px;
+    border: 1.5px solid #2563eb;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 0.84em;
+    font-weight: 700;
+    transition: all 0.22s ease;
+  }
+  .nav-lang-btn:hover {
+    background: #2563eb;
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
   }
 
-  /* ================= 2. 左侧个人信息栏（Sidebar）强制美化 ================= */
+  /* ================= 2. 左侧现代学术名片（Sidebar） ================= */
   .sidebar {
     opacity: 1 !important;
   }
-  .sidebar .profile_box,
-  .sidebar > div[itemscope] {
-    background: linear-gradient(180deg, #ffffff 0%, #f8faff 100%) !important;
-    border: 1px solid #e2e8f0 !important;
-    border-radius: 16px !important;
-    padding: 24px 18px !important;
-    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04) !important;
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  .modern-profile-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    padding: 26px 20px 22px 20px;
+    box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   }
-  .sidebar .profile_box:hover,
-  .sidebar > div[itemscope]:hover {
-    border-color: #93c5fd !important;
-    box-shadow: 0 10px 28px rgba(37, 99, 235, 0.09) !important;
+  .modern-profile-card:hover {
+    border-color: #93c5fd;
+    box-shadow: 0 12px 32px rgba(37, 99, 235, 0.09);
   }
-
-  /* 头像居中、圆润光晕与悬停微动效 */
-  .sidebar .author__avatar {
-    display: flex !important;
-    justify-content: center !important;
-    margin-bottom: 14px !important;
-    width: 100% !important;
+  .mp-avatar-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 16px;
   }
-  .sidebar .author__avatar img {
+  .mp-avatar-wrap img {
     width: 140px !important;
     height: 140px !important;
-    max-width: 140px !important;
-    object-fit: cover !important;
-    border-radius: 50% !important;
-    padding: 4px !important;
-    background: #ffffff !important;
-    border: 2px solid #dbeafe !important;
-    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.12) !important;
-    transition: all 0.3s ease !important;
+    object-fit: cover;
+    border-radius: 50%;
+    padding: 4px;
+    background: #ffffff;
+    border: 2px solid #dbeafe;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.14);
+    transition: all 0.3s ease;
   }
-  .sidebar .author__avatar img:hover {
-    transform: scale(1.04) translateY(-2px) !important;
-    border-color: #2563eb !important;
-    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.22) !important;
+  .mp-avatar-wrap img:hover {
+    transform: scale(1.04) translateY(-2px);
+    border-color: #2563eb;
+    box-shadow: 0 12px 26px rgba(37, 99, 235, 0.24);
   }
-
-  /* 姓名与简介居中排版 */
-  .sidebar .author__content {
-    display: block !important;
-    text-align: center !important;
-    padding-bottom: 12px !important;
-    margin-bottom: 12px !important;
-    border-bottom: 1px dashed #e2e8f0 !important;
-    width: 100% !important;
-  }
-  .sidebar .author__name {
-    font-size: 1.24em !important;
-    font-weight: 750 !important;
-    color: #0f172a !important;
-    margin-bottom: 8px !important;
-    text-align: center !important;
-  }
-  .sidebar .author__bio {
-    font-size: 0.85em !important;
-    color: #475569 !important;
-    line-height: 1.6 !important;
-    background: #f1f5f9 !important;
-    padding: 8px 12px !important;
-    border-radius: 10px !important;
-    border: 1px solid #e2e8f0 !important;
-    text-align: center !important;
-  }
-
-  /* 社交链接与地点悬停变色条 */
-  .sidebar .author__urls-wrapper {
-    display: block !important;
-    width: 100% !important;
-  }
-  .sidebar .author__urls {
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 5px !important;
-    padding-left: 0 !important;
-  }
-  .sidebar .author__urls li {
-    font-size: 0.88em !important;
-    color: #334155 !important;
-    padding: 6px 10px !important;
-    margin-bottom: 0 !important;
-    border-radius: 8px !important;
-    border: 1px solid transparent !important;
-    transition: all 0.2s ease !important;
-  }
-  .sidebar .author__urls li:hover {
-    background: #f3f7ff !important;
-    border-color: #bfdbfe !important;
-    color: #2563eb !important;
-    transform: translateX(4px) !important;
-  }
-  .sidebar .author__urls li a {
-    display: block !important;
-    color: inherit !important;
-    text-decoration: none !important;
-    font-weight: 500 !important;
-  }
-  .sidebar .author__urls li i,
-  .sidebar .author__urls li .ai {
-    color: #64748b !important;
-    width: 20px !important;
-    text-align: center !important;
-    margin-right: 6px !important;
-    transition: color 0.2s ease !important;
-  }
-  .sidebar .author__urls li:hover i,
-  .sidebar .author__urls li:hover .ai {
-    color: #2563eb !important;
-  }
-
-  /* ================= 3. 主页底部精致版权栏（Footer） ================= */
-  .custom-home-footer {
-    margin-top: 3em;
-    padding: 20px 24px;
-    background: #f8fafc;
-    border: 1px solid #e2e8f0;
-    border-radius: 12px;
+  .mp-header {
     text-align: center;
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+    border-bottom: 1px dashed #e2e8f0;
+  }
+  .mp-name {
+    font-size: 1.32em !important;
+    font-weight: 800 !important;
+    color: #0f172a !important;
+    margin: 0 0 2px 0 !important;
+  }
+  .mp-subname {
     font-size: 0.85em;
     color: #64748b;
-    line-height: 1.75;
-    transition: all 0.25s ease;
-  }
-  .custom-home-footer:hover {
-    background: #f3f7ff;
-    border-color: #bfdbfe;
-  }
-  .custom-home-footer strong {
-    color: #1e293b;
-  }
-  .custom-home-footer a {
-    color: #2563eb !important;
-    text-decoration: none !important;
     font-weight: 500;
+    margin-bottom: 10px;
   }
-  .custom-home-footer a:hover {
-    text-decoration: underline !important;
-  }
-
-  /* ================= 顶部状态与语言切换栏 ================= */
-  .lang-toolbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 20px;
-    padding: 10px 16px;
-    background: #f8fafc;
-    border: 1px solid var(--border-subtle);
-    border-radius: 12px;
-  }
-  .status-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    font-size: 0.84em;
+  .mp-bio-badge {
+    display: inline-block;
+    background: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+    font-size: 0.8em;
     font-weight: 600;
-    color: #0f766e;
-    background: #f0fdfa;
-    border: 1px solid #ccfbf1;
     padding: 4px 12px;
     border-radius: 999px;
+    line-height: 1.4;
   }
-  .status-dot {
-    width: 8px;
-    height: 8px;
-    background: #14b8a6;
+  .mp-meta-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+  .mp-meta-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 0.84em;
+    color: #475569;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: #f8fafc;
+    border: 1px solid transparent;
+    transition: all 0.2s ease;
+  }
+  .mp-meta-item:hover {
+    background: #f3f7ff;
+    border-color: #bfdbfe;
+    color: #1d4ed8;
+    transform: translateX(3px);
+  }
+  .mp-meta-item i {
+    color: #2563eb;
+    width: 14px;
+    text-align: center;
+    flex-shrink: 0;
+  }
+  .mp-social-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 4px;
+  }
+  .mp-social-btn {
+    width: 38px;
+    height: 38px;
     border-radius: 50%;
-    box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.2);
-  }
-  .lang-switch-btn {
-    cursor: pointer;
-    padding: 6px 16px;
-    border-radius: 999px;
-    border: 1.5px solid var(--primary);
     background: #ffffff;
-    color: var(--primary);
-    font-size: 0.85em;
-    font-weight: 600;
-    transition: all 0.25s ease;
+    border: 1px solid #e2e8f0;
+    color: #475569 !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.05em;
+    text-decoration: none !important;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    transition: all 0.22s ease;
   }
-  .lang-switch-btn:hover {
-    background: var(--primary);
-    color: #ffffff;
-    transform: translateY(-1px);
-    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+  .mp-social-btn:hover {
+    background: #2563eb !important;
+    border-color: #2563eb !important;
+    color: #ffffff !important;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(37, 99, 235, 0.28);
   }
 
-  /* ================= 右侧章节标题与卡片模块 ================= */
+  /* ================= 3. 右侧章节标题与卡片模块 ================= */
   .section-header {
     font-size: 1.32em;
     font-weight: 750;
     color: #0f172a;
-    margin-top: 2.1em;
+    margin-top: 2em;
     margin-bottom: 1em;
     padding-bottom: 0.45em;
     border-bottom: 2px solid #e2e8f0;
@@ -270,7 +242,6 @@
     margin-left: 8px;
   }
 
-  /* 个人简介卡片 */
   .hero-bio-card {
     background: linear-gradient(135deg, #ffffff 0%, #f8faff 100%);
     border: 1px solid #dbeafe;
@@ -310,7 +281,6 @@
     transform: translateY(-1px);
   }
 
-  /* 通用悬停变色卡片（News / Projects / Honors / Activities） */
   .interactive-item {
     background: var(--card-bg);
     border: 1px solid var(--border-subtle);
@@ -342,7 +312,6 @@
     background: var(--primary);
   }
 
-  /* 教育背景时间轴 */
   .edu-timeline {
     position: relative;
     padding-left: 24px;
@@ -386,7 +355,6 @@
     margin-bottom: 2px;
   }
 
-  /* 论文精装卡片 */
   .pub-card {
     background: #ffffff;
     border: 1px solid var(--border-subtle);
@@ -454,7 +422,6 @@
     border-radius: 6px;
   }
 
-  /* 审稿期刊铭牌 */
   .reviewer-grid {
     display: flex;
     flex-wrap: wrap;
@@ -478,7 +445,6 @@
     box-shadow: 0 4px 10px rgba(37, 99, 235, 0.1);
   }
 
-  /* 合作邀请卡片 */
   .collab-box {
     background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);
     border: 1px solid #bbf7d0;
@@ -495,142 +461,33 @@
     border-color: #86efac;
     box-shadow: 0 6px 18px rgba(22, 163, 74, 0.1);
   }
-  /* ================= 现代学术名片左侧栏（Modern Profile Card） ================= */
-  .sidebar {
-    opacity: 1 !important;
-  }
-  .modern-profile-card {
-    background: linear-gradient(180deg, #ffffff 0%, #f8faff 100%);
-    border: 1px solid #e2e8f0;
-    border-radius: 18px;
-    padding: 26px 20px 22px 20px;
-    box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-  .modern-profile-card:hover {
-    border-color: #93c5fd;
-    box-shadow: 0 12px 32px rgba(37, 99, 235, 0.09);
-  }
 
-  /* 头像 */
-  .mp-avatar-wrap {
-    display: flex;
-    justify-content: center;
-    margin-bottom: 16px;
-  }
-  .mp-avatar-wrap img {
-    width: 142px !important;
-    height: 142px !important;
-    object-fit: cover;
-    border-radius: 50%;
-    padding: 4px;
+  /* ================= 4. 底部版权栏 ================= */
+  .custom-home-footer {
+    margin-top: 3em;
+    padding: 20px 24px;
     background: #ffffff;
-    border: 2px solid #dbeafe;
-    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.14);
-    transition: all 0.3s ease;
-  }
-  .mp-avatar-wrap img:hover {
-    transform: scale(1.04) translateY(-2px);
-    border-color: #2563eb;
-    box-shadow: 0 12px 26px rgba(37, 99, 235, 0.24);
-  }
-
-  /* 姓名与身份标签 */
-  .mp-header {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
     text-align: center;
-    padding-bottom: 14px;
-    margin-bottom: 14px;
-    border-bottom: 1px dashed #e2e8f0;
-  }
-  .mp-name {
-    font-size: 1.32em !important;
-    font-weight: 800 !important;
-    color: #0f172a !important;
-    margin: 0 0 2px 0 !important;
-    letter-spacing: -0.01em;
-  }
-  .mp-subname {
     font-size: 0.85em;
     color: #64748b;
-    font-weight: 500;
-    margin-bottom: 10px;
+    line-height: 1.75;
+    transition: all 0.25s ease;
   }
-  .mp-bio-badge {
-    display: inline-block;
-    background: #eff6ff;
-    color: #1d4ed8;
-    border: 1px solid #bfdbfe;
-    font-size: 0.8em;
-    font-weight: 600;
-    padding: 4px 12px;
-    border-radius: 999px;
-    line-height: 1.4;
-    transition: all 0.2s ease;
-  }
-  .modern-profile-card:hover .mp-bio-badge {
-    background: #dbeafe;
-  }
-
-  /* 地点与学校信息行 */
-  .mp-meta-list {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    margin-bottom: 16px;
-  }
-  .mp-meta-item {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    font-size: 0.84em;
-    color: #475569;
-    padding: 6px 10px;
-    border-radius: 8px;
-    background: #f8fafc;
-    border: 1px solid transparent;
-    transition: all 0.2s ease;
-  }
-  .mp-meta-item:hover {
+  .custom-home-footer:hover {
     background: #f3f7ff;
     border-color: #bfdbfe;
-    color: #1d4ed8;
-    transform: translateX(3px);
   }
-  .mp-meta-item i {
-    color: #2563eb;
-    width: 14px;
-    text-align: center;
-    flex-shrink: 0;
+  .custom-home-footer strong {
+    color: #1e293b;
   }
-
-  /* 圆形社交图标按钮矩阵 */
-  .mp-social-grid {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 10px;
-    padding-top: 4px;
-  }
-  .mp-social-btn {
-    width: 38px;
-    height: 38px;
-    border-radius: 50%;
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    color: #475569 !important;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.05em;
+  .custom-home-footer a {
+    color: #2563eb !important;
     text-decoration: none !important;
-    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
-    transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+    font-weight: 500;
   }
-  .mp-social-btn:hover {
-    background: #2563eb !important;
-    border-color: #2563eb !important;
-    color: #ffffff !important;
-    transform: translateY(-3px);
-    box-shadow: 0 6px 14px rgba(37, 99, 235, 0.28);
+  .page__footer {
+    display: none !important;
   }
 </style>
