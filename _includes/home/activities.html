@@ -1,0 +1,8 @@
+<div class="section-header">😄 <span class="lang-en">Academic Activities</span><span class="lang-zh" style="display:none;">学术活动</span></div>
+{% for act in site.data.home.activities %}
+<div class="interactive-item">
+  <span class="date-tag">{{ act.date }}</span>
+  <span class="lang-en">{{ act.en }}</span>
+  <span class="lang-zh" style="display:none;">{{ act.zh }}</span>
+</div>
+{% endfor %}
