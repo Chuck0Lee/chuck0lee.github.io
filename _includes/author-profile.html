@@ -19,15 +19,15 @@
   <div class="mp-header">
     <h3 class="mp-name">
       <span class="lang-en">Qichang Li</span>
-      <span class="lang-zh" style="display:none;">李其昌</span>
+      <span class="lang-zh">李其昌</span>
     </h3>
     <div class="mp-subname">
       <span class="lang-en">李其昌 · Ph.D. Candidate</span>
-      <span class="lang-zh" style="display:none;">Qichang Li · 博士研究生</span>
+      <span class="lang-zh">Qichang Li · 博士研究生</span>
     </div>
     <div class="mp-bio-badge">
       <span class="lang-en">HDU &amp; Visiting Intern @ HKUST</span>
-      <span class="lang-zh" style="display:none;">杭电博士生 · 港科大访问实习生</span>
+      <span class="lang-zh">杭电博士生 · 港科大访问实习生</span>
     </div>
   </div>
 
@@ -35,21 +35,22 @@
     <div class="mp-meta-item">
       <i class="fas fa-map-marker-alt"></i>
       <span class="lang-en">Hangzhou / Hong Kong</span>
-      <span class="lang-zh" style="display:none;">中国 · 杭州 / 香港</span>
+      <span class="lang-zh">中国 · 杭州 / 香港</span>
     </div>
     <div class="mp-meta-item">
       <i class="fas fa-university"></i>
       <span class="lang-en">School of Cyberspace Security, HDU</span>
-      <span class="lang-zh" style="display:none;">杭州电子科技大学 网络空间安全学院</span>
+      <span class="lang-zh">杭州电子科技大学 网络空间安全学院</span>
     </div>
+    {% if author.email %}
+    <a class="mp-meta-item mp-email-link" href="mailto:{{ author.email }}" title="Send Email">
+      <i class="fas fa-envelope"></i>
+      <span>{{ author.email }}</span>
+    </a>
+    {% endif %}
   </div>
 
   <div class="mp-social-grid">
-    {% if author.email %}
-      <a class="mp-social-btn" href="mailto:{{ author.email }}" title="Email">
-        <i class="fas fa-envelope"></i>
-      </a>
-    {% endif %}
     {% if author.googlescholar %}
       <a class="mp-social-btn" href="{{ author.googlescholar }}" target="_blank" title="Google Scholar">
         <i class="fas fa-graduation-cap"></i>
