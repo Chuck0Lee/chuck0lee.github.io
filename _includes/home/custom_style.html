@@ -646,6 +646,81 @@
   .interest-tags {
     margin-bottom: 0 !important;
   }
+
+
+  /* ================= 现代三段式自定义顶部导航栏 ================= */
+  .custom-top-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid #e2e8f0;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+  }
+  .navbar-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0.65rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .navbar-brand {
+    font-size: 1.18rem;
+    font-weight: 800;
+    color: #0f172a !important;
+    text-decoration: none !important;
+    letter-spacing: -0.02em;
+    flex-shrink: 0;
+    transition: color 0.2s ease;
+  }
+  .navbar-brand:hover {
+    color: #2563eb !important;
+  }
+  .navbar-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+  }
+  .navbar-links a {
+    color: #475569 !important;
+    text-decoration: none !important;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+  }
+  .navbar-links a:hover {
+    color: #2563eb !important;
+    background: #eff6ff;
+  }
+  .nav-lang-btn {
+    flex-shrink: 0;
+    cursor: pointer;
+    padding: 6px 16px;
+    border-radius: 999px;
+    border: 1.5px solid #2563eb;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 0.85rem;
+    font-weight: 700;
+    transition: all 0.22s ease;
+  }
+  .nav-lang-btn:hover {
+    background: #2563eb;
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+  }
+
+
   
   /* ================= 4. 底部版权栏 ================= */
   .custom-home-footer {
