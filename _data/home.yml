@@ -27,14 +27,14 @@ news:
       🎉🎉 获批<strong>浙江省自然科学基金</strong>项目资助。
   - date: "2026.10"
     en: >-
-      🎉🎉 Our paper "<a href="https://ieeexplore.ieee.org/document/11703418" target="_blank">DPGA: Decentralized and Privacy-Preserving Group Authentication for Data Interactions in Dynamic Vehicular Platoons</a>" was accepted by <strong>IEEE Transactions on Dependable and Secure Computing (TDSC)</strong>!
+      🎉🎉 Our paper "<a href="https://ieeexplore.ieee.org/abstract/document/11737558/" target="_blank">DPGA: Decentralized and Privacy-Preserving Group Authentication for Data Interactions in Dynamic Vehicular Platoons</a>" was accepted by <strong>IEEE Transactions on Dependable and Secure Computing (TDSC)</strong>!
     zh: >-
-      🎉🎉 论文 "<a href="https://ieeexplore.ieee.org/document/11703418" target="_blank">DPGA: Decentralized and Privacy-Preserving Group Authentication for Data Interactions in Dynamic Vehicular Platoons</a>" 被信息安全顶刊 <strong>IEEE TDSC</strong> 录用！
+      🎉🎉 论文 "<a href="https://ieeexplore.ieee.org/abstract/document/11737558/" target="_blank">DPGA: Decentralized and Privacy-Preserving Group Authentication for Data Interactions in Dynamic Vehicular Platoons</a>" 被信息安全顶刊 <strong>IEEE TDSC</strong> 录用！
   - date: "2026.08"
     en: >-
-      🎉🎉 Our paper "<a href="https://ieeexplore.ieee.org/document/11583696" target="_blank">PAPS: A Power-Aware and Physically-Secure Cross-Domain Authentication Scheme for UAV-Assisted VANETs</a>" was accepted by <strong>IEEE Transactions on Dependable and Secure Computing (TDSC)</strong>!
+      🎉🎉 Our paper "<a href="https://ieeexplore.ieee.org/abstract/document/11647315/" target="_blank">PAPS: A Power-Aware and Physically-Secure Cross-Domain Authentication Scheme for UAV-Assisted VANETs</a>" was accepted by <strong>IEEE Transactions on Dependable and Secure Computing (TDSC)</strong>!
     zh: >-
-      🎉🎉 论文 "<a href="https://ieeexplore.ieee.org/document/11583696" target="_blank">PAPS: A Power-Aware and Physically-Secure Cross-Domain Authentication Scheme for UAV-Assisted VANETs</a>" 被信息安全顶刊 <strong>IEEE TDSC</strong> 录用！
+      🎉🎉 论文 "<a href="https://ieeexplore.ieee.org/abstract/document/11647315/" target="_blank">PAPS: A Power-Aware and Physically-Secure Cross-Domain Authentication Scheme for UAV-Assisted VANETs</a>" 被信息安全顶刊 <strong>IEEE TDSC</strong> 录用！
 
 # ================= 3. 教育背景 (Educations) =================
 educations:
@@ -49,7 +49,7 @@ educations:
     en: >-
       <strong>Ph.D. Candidate</strong> in School of Cyberspace Security, Hangzhou Dianzi University, Zhejiang. Advisor: Prof. <a href="https://faculty.hdu.edu.cn/wlkaqy/xyj/main.htm" target="_blank">Yingjie Xia</a>.
     zh: >-
-      <strong>博士研究生</strong>，网络空间安全学院，杭州电子科技大学，浙江。导师：<a href="https://faculty.hdu.edu.cn/wlkaqy/xyj/main.htm" target="_blank">夏莹杰</a> 教授。
+      <strong>博士研究生</strong>，网络空间安全学院，杭州电子科技大学，浙江。导师：<a href="https://faculty.hdu.edu.cn/wdzyjzx/xyj2/main.htm" target="_blank">夏莹杰</a> 教授。
   - period_en: "2021.09 - 2024.06"
     period_zh: "2021.09 - 2024.06"
     en: >-
@@ -67,7 +67,7 @@ educations:
 publications:
   - title: >-
       LETA: A Lattice-based Efficient and Traceable Privacy-Preserving Batch Authentication Scheme for Vehicle Platoon in VANETs
-    url: "https://ieeexplore.ieee.org/document/11006564"
+    url: "https://ieeexplore.ieee.org/abstract/document/11268274"
     authors: "<strong>Q. Li</strong>, Y. Xia, et al."
     ccf: "CCF-A"
     venue: "IEEE JSAC (IF: 17.2)"
@@ -75,7 +75,7 @@ publications:
 
   - title: >-
       DPGA: Decentralized and Privacy-Preserving Group Authentication for Data Interactions in Dynamic Vehicular Platoons
-    url: "https://ieeexplore.ieee.org/document/11703418"
+    url: "https://ieeexplore.ieee.org/abstract/document/11737558/"
     authors: "Y. Xia, <strong>Q. Li</strong>, et al."
     ccf: "CCF-A"
     venue: "IEEE TDSC (IF: 6.8)"
@@ -83,7 +83,7 @@ publications:
 
   - title: >-
       PAPS: A Power-Aware and Physically-Secure Cross-Domain Authentication Scheme for UAV-Assisted VANETs
-    url: "https://ieeexplore.ieee.org/document/11583696"
+    url: "https://ieeexplore.ieee.org/abstract/document/11647315/"
     authors: "X. Liu, X. Zhao, Y. Xia, Y. Li, Y. Zhang, <strong>Q. Li</strong>, X. Liu"
     ccf: "CCF-A"
     venue: "IEEE TDSC (IF: 6.8)"
@@ -91,7 +91,7 @@ publications:
 
   - title: >-
       Secure Data Sensing, Computing, and Dissemination in Vehicular Ad Hoc Networks [Monograph]
-    url: "https://link.springer.com/book/10.1007/978-981-96-3121-6"
+    url: "https://link.springer.com/book/10.1007/978-981-96-0336-7"
     authors: "Y. Xia, X. Liu, H. Wu, <strong>Q. Li</strong>"
     ccf: ""
     venue: "Springer"
@@ -99,7 +99,7 @@ publications:
 
   - title: >-
       A method for network intrusion detection based on GAN-CNN-BiLSTM
-    url: "https://thesai.org/Publications/ViewPaper?Volume=14&Issue=5&Code=IJACSA&SerialNo=44"
+    url: "https://www.proquest.com/openview/175afa53a183a6018621206b163bb52a/1?pq-origsite=gscholar&cbl=5444811"
     authors: "S. Li, <strong>Q. Li</strong>, M. Li"
     ccf: ""
     venue: "IJACSA, 14(5)"
@@ -107,7 +107,7 @@ publications:
 
   - title: >-
       Improved deep learning intrusion detection model based on GAN data enhancement
-    url: "https://journals.sagepub.com/doi/10.1177/18758967241305471"
+    url: "https://journals.sagepub.com/doi/abs/10.3233/JIFS-236285"
     authors: "S. Li, <strong>Q. Li</strong>, M. Li, et al."
     ccf: ""
     venue: "Journal of Intelligent & Fuzzy Systems, 49(1): 125-139"
@@ -115,7 +115,7 @@ publications:
 
   - title: >-
       Hyperchaotic Image Encryption System Based on Deep Learning LSTM
-    url: "https://thesai.org/Publications/ViewPaper?Volume=14&Issue=11&Code=IJACSA&SerialNo=79"
+    url: "https://openurl.ebsco.com/EPDB%3Agcd%3A14%3A1686318/detailv2?sid=ebsco%3Aplink%3Acrawler-gcd&id=ebsco%3Agcd%3A174053641&crl=c&jrnl=2158107X&link_origin=scholar.google.com"
     authors: "S. Li, M. Li, <strong>Q. Li</strong>, et al."
     ccf: ""
     venue: "IJACSA, 14(11)"
