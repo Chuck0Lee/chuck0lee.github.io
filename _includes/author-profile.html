@@ -8,12 +8,16 @@
 
 <div itemscope itemtype="http://schema.org/Person" class="modern-profile-card">
 
-  <!-- 1. 头像 -->
   <div class="mp-avatar-wrap">
-    <img src="{{ author.avatar | prepend: '/images/' | prepend: base_path }}" alt="{{ author.name }}">
+    {% if author.avatar contains "http" %}
+      <img src="{{ author.avatar }}" alt="{{ author.name }}">
+    {% elsif author.avatar contains "images/" %}
+      <img src="{{ author.avatar | prepend: '/' | prepend: base_path }}" alt="{{ author.name }}">
+    {% else %}
+      <img src="{{ author.avatar | prepend: '/images/' | prepend: base_path }}" alt="{{ author.name }}">
+    {% endif %}
   </div>
 
-  <!-- 2. 姓名与职位徽章 -->
   <div class="mp-header">
     <h3 class="mp-name">
       <span class="lang-en">Qichang Li</span>
@@ -29,7 +33,6 @@
     </div>
   </div>
 
-  <!-- 3. 地点与机构 -->
   <div class="mp-meta-list">
     <div class="mp-meta-item">
       <i class="fas fa-map-marker-alt"></i>
@@ -43,10 +46,9 @@
     </div>
   </div>
 
-  <!-- 4. 圆形学术社交图标矩阵（悬停变色） -->
   <div class="mp-social-grid">
     {% if author.email %}
-      <a class="mp-social-btn" href="mailto:{{ author.email }}" title="Email: {{ author.email }}">
+      <a class="mp-social-btn" href="mailto:{{ author.email }}" title="Email">
         <i class="fas fa-envelope"></i>
       </a>
     {% endif %}
