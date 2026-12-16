@@ -472,82 +472,63 @@
     display: none !important;
   }
 
-  /* ================= News 单条滚动播放样式 ================= */
-  .news-controls {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    margin-left: 8px;
-  }
-  .news-counter {
-    font-size: 0.72em;
-    font-weight: 600;
-    color: #64748b;
-    background: #f1f5f9;
-    padding: 2px 8px;
-    border-radius: 999px;
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  }
-  .news-nav-btn {
-    cursor: pointer;
-    width: 24px;
-    height: 24px;
-    line-height: 20px;
-    text-align: center;
-    border-radius: 6px;
-    border: 1px solid #cbd5e1;
-    background: #ffffff;
-    color: #475569;
-    font-size: 0.9em;
-    font-weight: 700;
-    padding: 0;
-    transition: all 0.2s ease;
-  }
-  .news-nav-btn:hover {
-    background: #2563eb;
-    border-color: #2563eb;
-    color: #ffffff;
-  }
-
-  .news-ticker-box {
+  /* ================= News 连续无缝向上滚动（Vertical Marquee） ================= */
+  .news-marquee-window {
     position: relative;
+    height: 138px; /* 固定视窗高度，可调整（约展示 2 条左右） */
+    overflow: hidden;
     background: #ffffff;
     border: 1px solid var(--border-subtle);
     border-left: 4px solid var(--primary);
     border-radius: 12px;
-    padding: 14px 18px;
-    margin-bottom: 16px;
+    padding: 0 16px;
+    margin-bottom: 18px;
     box-shadow: 0 3px 12px rgba(15, 23, 42, 0.03);
-    transition: all 0.25s ease;
-    overflow: hidden;
+    /* 上下边缘柔和渐隐效果，让滚动进出更高级 */
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%);
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
   }
-  .news-ticker-box:hover {
-    background: var(--primary-hover-bg);
+  .news-marquee-window:hover {
     border-color: var(--primary-border);
-    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.08);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.08);
   }
-  .news-slide {
-    display: none;
+
+  .news-marquee-track {
+    display: flex;
+    flex-direction: column;
+    animation: newsContinuousScroll 16s linear infinite;
+  }
+  /* 鼠标放上去立刻暂停滚动 */
+  .news-marquee-window:hover .news-marquee-track {
+    animation-play-state: paused;
+  }
+
+  .news-marquee-item {
+    display: flex;
     align-items: flex-start;
     gap: 10px;
-    line-height: 1.65;
-    animation: newsSlideUp 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+    padding: 10px 10px;
+    border-bottom: 1px dashed #f1f5f9;
+    line-height: 1.6;
+    font-size: 0.94em;
+    border-radius: 8px;
+    transition: background 0.2s ease;
   }
-  .news-slide.active {
-    display: flex;
+  .news-marquee-item:hover {
+    background: var(--primary-hover-bg);
   }
-  .news-slide .date-tag {
+  .news-marquee-item .date-tag {
     flex-shrink: 0;
     margin-top: 2px;
   }
-  @keyframes newsSlideUp {
-    from {
-      opacity: 0;
-      transform: translateY(10px);
-    }
-    to {
-      opacity: 1;
+
+  @keyframes newsContinuousScroll {
+    0% {
       transform: translateY(0);
+    }
+    100% {
+      transform: translateY(-50%);
     }
   }
 
