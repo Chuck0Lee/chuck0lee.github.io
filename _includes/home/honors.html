@@ -1,0 +1,7 @@
+<div class="section-header">🎖 <span class="lang-en">Honors and Awards</span><span class="lang-zh" style="display:none;">荣誉与奖项</span></div>
+{% for honor in site.data.home.honors %}
+<div class="interactive-item">
+  <span class="lang-en">{{ honor.icon }} {{ honor.en }}</span>
+  <span class="lang-zh" style="display:none;">{{ honor.icon }} {{ honor.zh }}</span>
+</div>
+{% endfor %}
