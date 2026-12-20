@@ -831,44 +831,51 @@
   }
 
 
- /* ================= 左侧个人栏全尺寸自适应（修复桌面端不占满整行） ================= */
+ /* ================= 左侧个人栏自适应（彻底解决窄屏挤成细条） ================= */
   .modern-profile-card {
     width: 100% !important;
     max-width: 100% !important;
     box-sizing: border-box !important;
-    overflow: hidden;
-    padding: clamp(16px, 2vw, 24px) clamp(12px, 1.4vw, 18px) !important;
+    padding: 22px 18px !important;
   }
 
-  /* 头像随侧边栏容器按比例缩放（保持正圆） */
+  /* 头像正圆缩放 */
   .mp-avatar-wrap img {
-    width: clamp(96px, 11vw, 140px) !important;
+    width: clamp(96px, 11vw, 136px) !important;
     height: auto !important;
     aspect-ratio: 1 / 1 !important;
     max-width: 100% !important;
   }
 
-  /* 姓名、徽章与邮箱防溢出自动换行 */
-  .mp-name {
-    font-size: clamp(1.1rem, 1.4vw, 1.32rem) !important;
-    word-break: break-word;
-  }
+  /* 徽章圆角改为 12px，防止多行时变成圆形大鸡蛋 */
   .mp-bio-badge {
+    border-radius: 12px !important;
+    padding: 5px 12px !important;
     max-width: 100%;
     white-space: normal;
-    word-break: break-word;
+    line-height: 1.45;
   }
+
+  /* 取消暴力拆字母，保留正常单词换行 */
   .mp-meta-item {
     min-width: 0;
-    word-break: break-word;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
   }
   .mp-meta-item span {
     min-width: 0;
+    overflow-wrap: break-word !important;
+  }
+  .mp-email-link span {
+    font-size: 0.92em;
     overflow-wrap: anywhere;
   }
 
-  /* 1. 桌面端（>= 925px）：恢复原主题左侧栏占比，并粘性跟随滚动 */
-  @media (min-width: 925px) {
+  /* 1. 足够宽的桌面端（>= 1180px）：左侧稳固停在左边，固定最小宽度防挤压 */
+  @media (min-width: 1180px) {
+    .sidebar {
+      min-width: 260px !important;
+    }
     .sidebar.sticky {
       position: sticky !important;
       top: 84px !important;
@@ -878,12 +885,12 @@
     }
   }
 
-  /* 2. 平板/手机端（< 925px）：才切换为上方居中的宽屏名片 */
-  @media (max-width: 924px) {
+  /* 2. 窗口一缩小（< 1180px，包括分屏/平板/手机）：立刻切换为顶部居中宽名片，永不变成细条！ */
+  @media (max-width: 1179px) {
     .sidebar {
       float: none !important;
       width: 100% !important;
-      margin-bottom: 20px !important;
+      margin: 0 auto 24px auto !important;
       padding: 0 !important;
     }
     .modern-profile-card {
