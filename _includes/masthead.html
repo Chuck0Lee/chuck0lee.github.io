@@ -18,10 +18,16 @@
       <a href="#others" onclick="scrollToSection(event, 'others')"><span class="lang-en">Others</span><span class="lang-zh">其他</span></a>
     </nav>
 
-    <!-- 右侧操作组：昼夜切换 + 中英文切换 -->
-    <div class="navbar-actions">
-      <button id="theme-toggle" class="nav-icon-btn" type="button" onclick="toggleTheme()" title="Toggle Light/Dark Mode">🌙</button>
-      <button id="lang-toggle" class="nav-lang-btn" type="button" onclick="toggleLanguage()">🌐 中文</button>
-    </div>
+    <!-- 右侧操作组：左右滑动昼夜开关 + 中英文切换 -->
+<div class="navbar-actions">
+  <button id="theme-toggle" class="theme-switch" type="button" onclick="toggleTheme()" title="Toggle Light/Dark Mode" aria-label="Toggle Light/Dark Mode">
+    <span class="theme-switch-track">
+      <span class="theme-switch-icon sun">☀️</span>
+      <span class="theme-switch-icon moon">🌙</span>
+      <span class="theme-switch-thumb"></span>
+    </span>
+  </button>
+  <button id="lang-toggle" class="nav-lang-btn" type="button" onclick="toggleLanguage()">🌐 中文</button>
+</div>
   </div>
 </header>
