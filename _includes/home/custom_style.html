@@ -727,6 +727,108 @@
   }
 
 
+  /* ================= 导航栏右侧按钮组 ================= */
+  .navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+  .nav-icon-btn {
+    cursor: pointer;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1.5px solid #e2e8f0;
+    background: #ffffff;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.22s ease;
+    padding: 0;
+  }
+  .nav-icon-btn:hover {
+    border-color: #2563eb;
+    background: #eff6ff;
+    transform: translateY(-1px);
+  }
+
+  /* ================= 夜晚模式（Dark Mode）全站适配 ================= */
+  html[data-theme="dark"] body {
+    background-color: #0f172a !important;
+    color: #e2e8f0 !important;
+  }
+  html[data-theme="dark"] .custom-top-navbar {
+    background: rgba(15, 23, 42, 0.92) !important;
+    border-bottom-color: #1e293b !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35) !important;
+  }
+  html[data-theme="dark"] .navbar-brand {
+    color: #f8fafc !important;
+  }
+  html[data-theme="dark"] .navbar-links a {
+    color: #cbd5e1 !important;
+  }
+  html[data-theme="dark"] .navbar-links a:hover {
+    color: #60a5fa !important;
+    background: #1e293b !important;
+  }
+  html[data-theme="dark"] .nav-icon-btn {
+    background: #1e293b;
+    border-color: #334155;
+  }
+  html[data-theme="dark"] .nav-lang-btn {
+    background: #1e293b !important;
+    border-color: #3b82f6 !important;
+    color: #93c5fd !important;
+  }
+  html[data-theme="dark"] .nav-lang-btn:hover {
+    background: #2563eb !important;
+    color: #ffffff !important;
+  }
+
+  /* 卡片与内容区深色适配 */
+  html[data-theme="dark"] .modern-profile-card,
+  html[data-theme="dark"] .hero-bio-card,
+  html[data-theme="dark"] .news-marquee-window,
+  html[data-theme="dark"] .interactive-item,
+  html[data-theme="dark"] .edu-node,
+  html[data-theme="dark"] .pub-card,
+  html[data-theme="dark"] .reviewer-pill,
+  html[data-theme="dark"] .custom-home-footer {
+    background: #1e293b !important;
+    border-color: #334155 !important;
+    color: #e2e8f0 !important;
+  }
+  html[data-theme="dark"] .mp-name,
+  html[data-theme="dark"] .section-header,
+  html[data-theme="dark"] .pub-title,
+  html[data-theme="dark"] .custom-home-footer strong,
+  html[data-theme="dark"] .scholar-label {
+    color: #f1f5f9 !important;
+  }
+  html[data-theme="dark"] .mp-subname,
+  html[data-theme="dark"] .pub-authors,
+  html[data-theme="dark"] .hero-intro-text,
+  html[data-theme="dark"] .custom-home-footer {
+    color: #94a3b8 !important;
+  }
+  html[data-theme="dark"] .mp-meta-item,
+  html[data-theme="dark"] .mp-social-btn,
+  html[data-theme="dark"] .scholar-pill {
+    background: #0f172a !important;
+    border-color: #334155 !important;
+    color: #cbd5e1 !important;
+  }
+  html[data-theme="dark"] .collab-box {
+    background: #064e3b !important;
+    border-color: #059669 !important;
+    color: #d1fae5 !important;
+  }
+  html[data-theme="dark"] .news-marquee-item {
+    border-bottom-color: #334155 !important;
+  }
   
   /* ================= 4. 底部版权栏 ================= */
   .custom-home-footer {
