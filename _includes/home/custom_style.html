@@ -900,6 +900,63 @@
   }
 
 
+
+  /* ================= 左右滑动昼夜切换开关（Theme Toggle Switch） ================= */
+  .theme-switch {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    outline: none;
+  }
+  .theme-switch-track {
+    position: relative;
+    width: 58px;
+    height: 30px;
+    border-radius: 999px;
+    background: #e2e8f0;
+    border: 1px solid #cbd5e1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6px;
+    box-sizing: border-box;
+    transition: background 0.3s ease, border-color 0.3s ease;
+  }
+  .theme-switch-icon {
+    font-size: 13px;
+    line-height: 1;
+    z-index: 1;
+    user-select: none;
+    transition: opacity 0.25s ease;
+  }
+  .theme-switch-thumb {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.2);
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.3s ease;
+  }
+  .theme-switch:hover .theme-switch-track {
+    border-color: #2563eb;
+  }
+
+  /* 夜晚模式：轨道变深蓝、滑块平滑向右移动 28px */
+  html[data-theme="dark"] .theme-switch-track {
+    background: #1e293b;
+    border-color: #3b82f6;
+  }
+  html[data-theme="dark"] .theme-switch-thumb {
+    transform: translateX(28px);
+    background: #0f172a;
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.45);
+  }
   
   /* ================= 4. 底部版权栏 ================= */
   .custom-home-footer {
