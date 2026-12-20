@@ -829,6 +829,76 @@
   html[data-theme="dark"] .news-marquee-item {
     border-bottom-color: #334155 !important;
   }
+
+
+  /* ================= 左侧个人栏全尺寸自适应（Responsive Sidebar） ================= */
+  .sidebar {
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .modern-profile-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    overflow: hidden;
+    /* 卡片内边距随屏幕宽度平滑缩放 */
+    padding: clamp(16px, 2vw, 26px) clamp(14px, 1.5vw, 20px) !important;
+  }
+
+  /* 头像随容器宽度按比例缩放（保持正圆） */
+  .mp-avatar-wrap img {
+    width: clamp(92px, 11vw, 140px) !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1 !important;
+    max-width: 100% !important;
+  }
+
+  /* 姓名、徽章与邮箱防溢出自动换行 */
+  .mp-name {
+    font-size: clamp(1.12rem, 1.5vw, 1.32rem) !important;
+    word-break: break-word;
+  }
+  .mp-bio-badge {
+    max-width: 100%;
+    white-space: normal;
+    word-break: break-word;
+  }
+  .mp-meta-item {
+    min-width: 0;
+    word-break: break-word;
+  }
+  .mp-meta-item span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  /* 1. 大屏/桌面端（>= 925px）：左侧栏固定粘性跟随滚动 */
+  @media (min-width: 925px) {
+    .sidebar.sticky {
+      position: sticky !important;
+      top: 84px !important; /* 自动避开顶部悬浮导航栏 */
+      max-height: calc(100vh - 104px) !important;
+      overflow-y: auto !important;
+      scrollbar-width: thin;
+    }
+  }
+
+  /* 2. 平板/窄窗口（< 925px）：自动切换为上方居中的宽屏名片 */
+  @media (max-width: 924px) {
+    .sidebar {
+      float: none !important;
+      width: 100% !important;
+      margin-bottom: 20px !important;
+      padding: 0 !important;
+    }
+    .modern-profile-card {
+      max-width: 560px !important;
+      margin: 0 auto !important;
+    }
+  }
+
+
   
   /* ================= 4. 底部版权栏 ================= */
   .custom-home-footer {
