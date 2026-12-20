@@ -1,4 +1,17 @@
 <script>
+  /* ================= 1. 强制页内平滑滚动（防止跳转刷新） ================= */
+  function scrollToSection(e, id) {
+    const target = document.getElementById(id);
+    if (target) {
+      e.preventDefault();
+      const navOffset = 80; // 预留顶部导航栏高度
+      const topPos = target.getBoundingClientRect().top + window.pageYOffset - navOffset;
+      window.scrollTo({ top: topPos, behavior: 'smooth' });
+      history.replaceState(null, null, '#' + id);
+    }
+  }
+
+  /* ================= 2. 中英文切换 ================= */
   function applyLanguage(lang) {
     document.documentElement.setAttribute('data-lang', lang);
     document.querySelectorAll('#lang-toggle, .nav-lang-btn').forEach(btn => {
@@ -12,8 +25,27 @@
     applyLanguage(current === 'en' ? 'zh' : 'en');
   }
 
+  /* ================= 3. 白天 / 夜晚（Dark Mode）切换 ================= */
+  function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    const btn = document.getElementById('theme-toggle');
+    if (btn) {
+      btn.textContent = (theme === 'dark') ? '☀️' : '🌙';
+      btn.title = (theme === 'dark') ? 'Switch to Light Mode' : 'Switch to Dark Mode';
+    }
+    localStorage.setItem('academic_site_theme', theme);
+  }
+
+  function toggleTheme() {
+    const current = document.documentElement.getAttribute('data-theme') || 'light';
+    applyTheme(current === 'dark' ? 'light' : 'dark');
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
-    const saved = localStorage.getItem('academic_site_lang') || 'en';
-    applyLanguage(saved);
+    const savedLang = localStorage.getItem('academic_site_lang') || 'en';
+    applyLanguage(savedLang);
+
+    const savedTheme = localStorage.getItem('academic_site_theme') || 'light';
+    applyTheme(savedTheme);
   });
 </script>
